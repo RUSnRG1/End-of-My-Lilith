@@ -753,6 +753,18 @@ footer .social-icons img {
         border-radius: 14px;
     }
 
+    /* 記事詳細は二重枠の余白を抑え、スマホでも本文幅を確保する */
+    body.blog-detail-page #container {
+        margin: 8px;
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    body.blog-detail-page .blog_text {
+        padding: 12px;
+        border-radius: 14px;
+    }
+
     body.about-page #container {
         margin: 16px;
         padding: 20px;
